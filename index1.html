@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Registration</title>
+  <style>
+    body {
+  font-family: Arial, sans-serif3Q;
+  background: #f4f4f4;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: url('download\ \(1\)-Picsart-AiImageEnhancer.jpg') no-repeat center center fixed;
+  background-size: cover;
+  margin: 0;
+  padding: 0;
+}
+
+
+.form-container {
+  background:aliceblue;
+  padding: 20px;
+  max-width: 400px;
+  margin: 50px auto;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.event-image {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+
+h2 {
+  text-align: center;
+}
+
+input, select,  button {
+  width: 95%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  background: green;
+  color: white;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+}
+
+button:hover {
+  background: #218838;
+}
+#event{
+    width: 100%;
+}
+  </style>
+</head>
+<body>
+<!-- <img src="download (1).jpg" alt=""> -->
+<div class="form-container">
+   <img src="download.jpg" alt="Event Banner" class="event-image">
+  <h2>Event Registration Form</h2>
+  <form id="registrationForm">
+    <input type="text" id="name" placeholder="Full Name" required>
+    <input type="email" id="email" placeholder="Email Address" required>
+    <input type="tel" id="phone" placeholder="Phone Number" required>
+    <input type="text" id="Location"placeholder="Place" required>
+    <select id="event" required>
+      <option>Select Maximum Persons</option>
+       <option> 1 </option>
+      <option > 2 </option>
+      <option> 3 </option>
+      <option > 4 </option>
+    </select>
+    <!-- <textarea id="message" placeholder="Additional Message"></textarea> -->
+      
+    <button type="submit">Register</button>
+  </form>
+</div>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>
